@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-integrations/3d-applications/3ds-max/substance-in-3ds-max-overview.html"
+helpx_url: "https://helpx.adobe.com/br/substance-3d-integrations/3d-applications/3ds-max/substance-in-3ds-max-overview.html"
 breadcrumb-title: ""
 description: Saiba mais sobre o plug-in Substance para 3ds Max e como importar e usar materiais Substance em seus projetos.
 helpx_creative_field: ""
@@ -79,7 +79,7 @@ Dois fluxos de trabalho de OpenPBR estão disponíveis na **lista de fluxos de t
 
 ### O que é OpenPBR?
 
-OpenPBR é um modelo de sombreamento de material aberto e baseado em física desenvolvido pela Adobe e Autodesk e contribuído para a Academy Software Foundation (ASWF). Fornece uma definição de material unificada compatível com renderizadores. Para obter mais informações, visite a [documentação de OpenPBR](https://experienceleague.adobe.com/en/docs/substance-3d/general-knowledge/openpbr/openpbr-overview).
+OpenPBR é um modelo de sombreamento de material aberto e baseado em física desenvolvido pela Adobe e Autodesk e contribuído para a Academy Software Foundation (ASWF). Fornece uma definição de material unificada compatível com renderizadores. Para obter mais informações, visite a [documentação de OpenPBR](https://experienceleague.adobe.com/pt-br/docs/substance-3d/general-knowledge/openpbr/openpbr-overview).
 
 ### Quando usar um fluxo de trabalho de OpenPBR
 

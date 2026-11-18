@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-integrations/3d-applications/maya/using-workflows.html"
+helpx_url: "https://helpx.adobe.com/br/substance-3d-integrations/3d-applications/maya/using-workflows.html"
 breadcrumb-title: ""
 description: Crie e use predefinições de renderização para saídas de Substance no Maya para gerar automaticamente redes de sombreador para renderizadores diferentes.
 helpx_creative_field: ""
@@ -69,7 +69,7 @@ Dois fluxos de trabalho de OpenPBR estão disponíveis na lista Fluxos de trabal
 
 ### O que é OpenPBR
 
-OpenPBR é um modelo de sombreamento de material aberto e baseado em física desenvolvido pela Adobe e Autodesk e contribuído para a Academy Software Foundation (ASWF). Fornece uma definição de material unificada compatível com renderizadores. Para obter mais informações, visite a [documentação de OpenPBR](https://experienceleague.adobe.com/en/docs/substance-3d/general-knowledge/openpbr/openpbr-overview).
+OpenPBR é um modelo de sombreamento de material aberto e baseado em física desenvolvido pela Adobe e Autodesk e contribuído para a Academy Software Foundation (ASWF). Fornece uma definição de material unificada compatível com renderizadores. Para obter mais informações, visite a [documentação de OpenPBR](https://experienceleague.adobe.com/pt-br/docs/substance-3d/general-knowledge/openpbr/openpbr-overview).
 
 ### Quando usar um fluxo de trabalho de OpenPBR
 
