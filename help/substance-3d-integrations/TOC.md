@@ -2,9 +2,9 @@
 user-guide-description: Ecossistema do Substance 3D
 user-guide-title: Ecossistema do Substance 3D
 breadcrumb-title: Guia do usuário do ecossistema do Substance 3D
-source-git-commit: 28a9d8cf7a4eed4163f99e8158c9cb8f9da88302
+source-git-commit: 6453364f7dafa75c5bb2531a8707257498953e23
 workflow-type: tm+mt
-source-wordcount: '826'
+source-wordcount: '828'
 ht-degree: 2%
 ---
 
@@ -148,7 +148,7 @@ ht-degree: 2%
       + [Maya 2.0.3](/help/substance-3d-integrations/3d-applications/maya/maya-plugin-release-notes/maya-2-0-3/maya-2-0-3.md)
       + [Maya 0.9.11](/help/substance-3d-integrations/3d-applications/maya/maya-plugin-release-notes/maya-0-9-11/maya-0-9-11.md)
     + [Visão geral do Substance no Maya](/help/substance-3d-integrations/3d-applications/maya/in-maya-overview/substance-in-maya-overview.md)
-    + [Instalação](/help/substance-3d-integrations/3d-applications/maya/installation/installation.md)
+    + [Baixar e instalar](/help/substance-3d-integrations/3d-applications/maya/installation/installation.md)
     + [Nó de saída do Substance](/help/substance-3d-integrations/3d-applications/maya/output-node/substance-output-node.md)
     + [Uso de fluxos de trabalho](/help/substance-3d-integrations/3d-applications/maya/using-workflows/using-workflows.md)
     + [Trabalhar com saídas](/help/substance-3d-integrations/3d-applications/maya/working-with-outputs/working-with-outputs.md)
