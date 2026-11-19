@@ -10,19 +10,13 @@ helpx_tags: ""
 title: Baixar e instalar
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 28a9d8cf7a4eed4163f99e8158c9cb8f9da88302
+source-git-commit: 0b6fbb25891bf442fc52b52089422ab0f762c1ae
 workflow-type: tm+mt
-source-wordcount: '130'
+source-wordcount: '91'
 ht-degree: 0%
 ---
 
 # Baixar e instalar
-
-O plug-in Substance no Maya está incluído por padrão no instalador do Maya.
-
-Você pode baixar versões mais recentes do instalador na página [Adobe Substance 3D para Maya](https://substance3d.adobe.com/plugins/substance-in-maya/).
-
-## Versões mais antigas de plug-ins
 
 A versão mais recente do plug-in é distribuída nativamente pela Autodesk com a versão compatível mais recente do Maya. Se você precisar de uma compilação específica para uma versão mais antiga, os links para download estão disponíveis abaixo
 
