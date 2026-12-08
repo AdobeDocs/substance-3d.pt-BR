@@ -1,5 +1,5 @@
 ---
-helpx_url: 'https://helpx.adobe.com/br/substance-3d-bake/features/matching-by-name.html'
+helpx_url: 'https://helpx.adobe.com/substance-3d-bake/features/matching-by-name.html'
 breadcrumb-title: ''
 description: Use o recurso Correspondência por nome para isolar malhas de baixo e alto polígono e evitar sangramento de geometria durante o fça bake.
 helpx_creative_field: ''
@@ -14,9 +14,7 @@ source-git-commit: d57629bee333101dd9f40f30ed24ff84b6b8c6f1
 workflow-type: tm+mt
 source-wordcount: '739'
 ht-degree: 0%
-
 ---
-
 
 # Correspondência por nome
 
@@ -50,7 +48,7 @@ Ao habilitar a opção Corresponder por nome para a configuração **Ignorar fac
 
 ## Como Funciona A Correspondência Por Nome
 
-O sistema Correspondência por nome funciona lendo o nome da geometria nas malhas de poli altas e baixas e usando uma palavra-chave (o sufixo) para identificar/corresponder os nomes. Por padrão, os padeiros usam o sufixo específico, mas podem mudar (veja abaixo).
+O sistema Correspondência por nome funciona lendo o nome da geometria nas malhas de poli altas e baixas e usando uma palavra-chave (o sufixo) para identificar/corresponder os nomes. Por padrão, os baker usam o sufixo específico, mas podem ser alterados (veja abaixo).
 
 Os sufixos atuais compatíveis são:
 
@@ -58,12 +56,12 @@ Os sufixos atuais compatíveis são:
 | --- | --- | --- |
 | Poli alto | *\_alto* | Usado para isolar o nome da malha poli alta para coincidir com a poli baixa. |
 | Low Poly | *\_low* | Usado para isolar o nome da malha de poli baixo para coincidir com o de poli alto. |
-| Ignorar Face Traseira | *\_ignorebf* | Usado para ignorar faces traseiras de padeiros usando raios secundários, como a Oclusão Ambiente.*Esse sufixo deve estar presente apenas nas malhas de alta pressão, por exemplo:**mesh\_high\_ignorebf*** |
+| Ignorar Face Traseira | *\_ignorebf* | Usado para ignorar faces traseiras de baker que usam raios secundários, como a Oclusão de ambiente.*Este sufixo deve estar presente apenas nas malhas de poli alto, por exemplo:**malha\_alta\_ignrebf*** |
 
 Algumas regras a serem consideradas para fazer esse recurso funcionar corretamente:
 
 * A Correspondência por Nome deve ser habilitada em [Parâmetros Comuns](../../bakers-settings/common-parameters/common-parameters.md), pois está **desativada por padrão**.
-* Uma configuração secundária Correspondência por Nome pode ser habilitada em alguns padeiros (como [Oclusão ambiente](../../bakers-settings/ambient-occlusion-from/ambient-occlusion-from-mesh.md)) porque eles produzem raios secundários.
+* Uma configuração secundária Correspondência por Nome pode ser habilitada em alguns baker (como [Oclusão de ambiente](../../bakers-settings/ambient-occlusion-from/ambient-occlusion-from-mesh.md)) porque eles produzem raios secundários.
 * A correspondência diferencia maiúsculas de minúsculas, isso significa que uma malha chamada “**Vela**” não corresponderá a outra chamada “**vela**”.
 * Várias malhas podem ser combinadas com base no local em que o sufixo está presente no nome da geometria.
 
@@ -75,23 +73,23 @@ Veja a seguir exemplos de como a correspondência pode funcionar (usando o sufix
 | <ul data-preserve-html="true"><li data-preserve-html="true">Head_low</li></ul> | <ul data-preserve-html="true"><li data-preserve-html="true">Head_high</li></ul> | <ul data-preserve-html="true"><li data-preserve-html="true">head_high</li></ul> |
 | <ul data-preserve-html="true"><li data-preserve-html="true">Leg_low_top</li></ul> | <ul data-preserve-html="true"><li data-preserve-html="true">Leg_high</li><li data-preserve-html="true">Leg_high_top</li><li data-preserve-html="true">Leg_high_high_top</li></ul> | <ul data-preserve-html="true"><li data-preserve-html="true">Leg_top_high</li></ul> |
 
-## Como preparar os padeiros
+## Como configurar os baker
 
 ### Ativando Correspondência por Nome
 
-A Correspondência por Nome pode ser habilitada nos [Parâmetros Comuns](../../bakers-settings/common-parameters/common-parameters.md) das configurações de Baker:
+A Correspondência por Nome pode ser habilitada nos [Parâmetros Comuns](../../bakers-settings/common-parameters/common-parameters.md) das configurações do Baker:
 
 | *Software* | *Definindo Configuração* |
 | --- | --- |
-| **Substance Painter** | <ol class="steps" data-preserve-html="true"> <li class="step" data-preserve-html="true">     Abra a janela de preparo (por meio das Configurações do conjunto de texturas).    </li> <li class="step" data-preserve-html="true">     Exiba os Parâmetros Comuns.    </li> <li class="step" data-preserve-html="true">     Altere a configuração <strong>Corresponder</strong> de “Sempre” para “Por Nome de Malha”.<br/> <img data-preserve-html="true" src="../../assets/baking-match-setting-sp.png"/>    </li> </ol> |
-| **Substance Designer** | <ol class="steps" data-preserve-html="true"> <li class="step" data-preserve-html="true">     Abra a Janela de Preparação (clicando com o botão direito do mouse em uma malha vinculada na Janela do Explorer).    </li> <li class="step" data-preserve-html="true">     Altere a configuração <strong>Corresponder</strong> de “Sempre” para “Por nome de malha”. <br/> <br/>    </li> </ol> |
+| **Substance Painter** | <ol class="steps" data-preserve-html="true"> <li class="step" data-preserve-html="true">     Abra a janela de Fça bake (por meio das Configurações do conjunto de texturas).    </li> <li class="step" data-preserve-html="true">     Exiba os Parâmetros Comuns.    </li> <li class="step" data-preserve-html="true">     Altere a configuração <strong>Corresponder</strong> de “Sempre” para “Por Nome de Malha”.<br/> <img data-preserve-html="true" src="../../assets/baking-match-setting-sp.png"/>    </li> </ol> |
+| **Substance Designer** | <ol class="steps" data-preserve-html="true"> <li class="step" data-preserve-html="true">     Abra a Janela de Fça bake (clicando com o botão direito do mouse em uma malha vinculada na Janela do Explorer).    </li> <li class="step" data-preserve-html="true">     Altere a configuração <strong>Corresponder</strong> de “Sempre” para “Por nome de malha”. <br/> <br/>    </li> </ol> |
 
 ### Alterando os nomes de sufixo
 
 Os sufixos padrão são \_low e \_high e podem ser alterados da seguinte maneira:
 
 * **Substance Painter**: na [janela de Fça bake](../../getting-started/software-interface/3d-painter/substance-3d-painter.md), dentro dos parâmetros comuns.
-* **Substance Designer**: em [Configurações do projeto](https://experienceleague.adobe.com/pt-br/docs/substance-3d-designer/using/workspace/preferences/project-settings), nas configurações do Faço bake.
+* **Substance Designer**: em [Configurações do projeto](https://experienceleague.adobe.com/en/docs/substance-3d-designer/using/workspace/preferences/project-settings), nas configurações do Faço bake.
 
 ## Malhas de alto polígono do zBrush
 
